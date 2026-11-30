@@ -26,6 +26,10 @@ captures/
 *.keystore
 !debug.keystore
 
+# 发布签名密钥与口令，绝不入库
+keystore.properties
+keystore/
+
 # 系统与编辑器
 .DS_Store
 Thumbs.db
