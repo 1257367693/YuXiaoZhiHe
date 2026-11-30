@@ -11,6 +11,12 @@
 <img alt="targetSdk" src="https://img.shields.io/badge/targetSdk-34-3DDC84?logo=android&logoColor=white">
 </p>
 
+## 下载
+
+[**前往 Releases 下载最新版 APK**](https://github.com/1257367693/YuXiaoZhiHe/releases/latest)——Android 8.0+，已签名。
+
+> 若之前装过自行编译的 debug 版，需先卸载再安装（签名不同，无法覆盖）。
+
 ## 界面
 
 <table>
