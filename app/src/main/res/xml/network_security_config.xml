@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  放行明文 HTTP。
+
+  设备指纹识别需要读取路由器 / NAS / 摄像头自带的 HTTP 管理页，这类设备
+  几乎都不提供 HTTPS，而 Android 9+ 默认禁止明文流量。network-security-config
+  不支持按 IP 段(CIDR)放行，因此这里放开全局 cleartext；本应用除局域网探测外
+  不发起任何外网请求，实际暴露面仅限本机所在网段。
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

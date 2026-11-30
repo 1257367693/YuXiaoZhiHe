@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.kotlin/
+
+# 本地 SDK 路径，因机器而异，不入库
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 构建产物
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# 签名文件
+*.jks
+*.keystore
+!debug.keystore
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log
